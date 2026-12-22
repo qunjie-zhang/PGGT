@@ -1,0 +1,2 @@
+"""Component filtering module resources."""
+

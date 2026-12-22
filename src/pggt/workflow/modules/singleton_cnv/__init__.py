@@ -1,0 +1,2 @@
+"""Singleton CNV module resources."""
+

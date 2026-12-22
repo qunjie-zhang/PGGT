@@ -1,0 +1,2 @@
+"""Singleton scoring module resources."""
+

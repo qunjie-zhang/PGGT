@@ -1,0 +1,6 @@
+recursive-include src/pggt *.py *.sh
+recursive-include tests *.py
+global-exclude *.py[cod] *.docx *.[mM][dD]
+include LICENSE README.md CHANGELOG.md
+prune build
+prune dist

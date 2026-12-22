@@ -1,0 +1,2 @@
+"""Graph projection module resources."""
+

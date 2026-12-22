@@ -1,0 +1,35 @@
+# Python builds and caches
+*.egg-info/
+*.py[cod]
+__pycache__/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+.eggs/
+
+# Local environments, credentials and editor files
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pypirc
+*.key
+*.pem
+.vscode/
+.idea/
+.DS_Store
+*.log
+*.tmp
+
+# Local research documents
+*.docx
+*.[mM][dD]
+!/README.md
+!/CHANGELOG.md

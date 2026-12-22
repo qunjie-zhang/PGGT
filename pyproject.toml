@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pggt"
+version = "2.6.5"
+description = "Graph-to-allele, CNV and PAV workflow for multi-genome analysis"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    { name = "Junhao Cai" },
+]
+keywords = ["pangenome", "GFA", "GFF3", "CNV", "PAV", "bioinformatics", "genomics"]
+dependencies = [
+    "numpy>=1.23",
+    "psutil>=5.9",
+    "scikit-learn>=1.2",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Natural Language :: English",
+    "Natural Language :: Chinese (Simplified)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.urls]
+Homepage = "https://github.com/qunjie-zhang/PGGT"
+Repository = "https://github.com/qunjie-zhang/PGGT"
+Issues = "https://github.com/qunjie-zhang/PGGT/issues"
+
+[project.scripts]
+pggt = "pggt.cli:main"
+pggt-module5 = "pggt.cli:module5_main"
+pggt-module6 = "pggt.cli:module6_main"
+pggt-sv = "pggt.cli:sv_main"
+pggt-gene-search = "pggt.cli:gene_search_main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+pggt = [
+    "workflow/*.py",
+    "workflow/*.sh",
+    "workflow/lib/*.sh",
+    "workflow/modules/graph/*.py",
+    "workflow/modules/graph/*.sh",
+    "workflow/modules/component_filter/*.py",
+    "workflow/modules/component_filter/*.sh",
+    "workflow/modules/singleton_score/*.py",
+    "workflow/modules/singleton_score/*.sh",
+    "workflow/modules/singleton_cnv/*.py",
+    "workflow/modules/singleton_cnv/*.sh",
+    "workflow/modules/allele_cnv_pav/*.py",
+    "workflow/modules/allele_cnv_pav/*.sh",
+    "workflow/modules/coding_gene_gff/*.py",
+    "workflow/modules/coding_gene_gff/*.sh",
+    "workflow/modules/component_sv/*.py",
+    "workflow/modules/component_sv/*.sh",
+]
